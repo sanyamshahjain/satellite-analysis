@@ -1,0 +1,13 @@
+# Virtual environment
+sat-env/
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Large raw datasets (keeps data/processed/ tracked)
+data/raw/
+
+notebooks/SectorWise_Analysis/Global_Sectorwise_analysis/Data/
+
